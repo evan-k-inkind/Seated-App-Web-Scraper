@@ -1,0 +1,45 @@
+======================================================================
+SEATED RESTAURANT SCRAPE SUMMARY
+======================================================================
+
+Generated: 2025-10-02 09:52:14
+Total Restaurants: 160
+
+BREAKDOWN BY CITY:
+----------------------------------------------------------------------
+
+Chicago: 40 restaurants
+  Google Maps links: 0/40 (0.0%)
+  Yelp links: 0/40 (0.0%)
+  Website/Menu links: 0/40 (0.0%)
+  Cuisine info: 40/40 (100.0%)
+
+LA: 40 restaurants
+  Google Maps links: 0/40 (0.0%)
+  Yelp links: 0/40 (0.0%)
+  Website/Menu links: 0/40 (0.0%)
+  Cuisine info: 40/40 (100.0%)
+
+Miami: 40 restaurants
+  Google Maps links: 0/40 (0.0%)
+  Yelp links: 0/40 (0.0%)
+  Website/Menu links: 0/40 (0.0%)
+  Cuisine info: 40/40 (100.0%)
+
+NYC: 40 restaurants
+  Google Maps links: 0/40 (0.0%)
+  Yelp links: 0/40 (0.0%)
+  Website/Menu links: 0/40 (0.0%)
+  Cuisine info: 40/40 (100.0%)
+
+======================================================================
+OVERALL DATA QUALITY
+======================================================================
+
+Google Maps Links: 0/160 (0.0%)
+Yelp Links: 0/160 (0.0%)
+Website/Menu Links: 0/160 (0.0%)
+Cuisine Type: 160/160 (100.0%)
+Price Range: 160/160 (100.0%)
+Rating: 158/160 (98.8%)
+Rewards Info: 160/160 (100.0%)
